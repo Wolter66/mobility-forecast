@@ -1,0 +1,9 @@
+data/
+.env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+mlruns/
+.pytest_cache/
+*.tmp
