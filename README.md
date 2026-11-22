@@ -18,6 +18,8 @@
 
 **Windows (PowerShell):**
 ```powershell
+git clone https://github.com/Wolter66/mobility-forecast.git
+cd mobility-forecast
 py -3.12 -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
 copy .env.example .env
